@@ -445,4 +445,4 @@ zipp                           4.1.2                  python
 zix-libs                       0.6.2-r0               apk                              
 zlib                           1.4-r0                 apk                              
 zlib                           2.3.3                  UnknownPackage                   
-zstd-libs                      1.6.0-r0               apk                              
+zstd-libs                      1.6.0-r1               apk                              
